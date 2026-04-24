@@ -1,0 +1,6 @@
+backend/node_modules
+backend/quiz.db
+**/.DS_Store
+*.db
+*.db-shm
+*.db-wal
