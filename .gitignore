@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Lock files
+package-lock.json
+
+# SQLite databases
+*.db
+*.db-shm
+*.db-wal
+
+# OS
+.DS_Store
